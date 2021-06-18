@@ -58,6 +58,9 @@ The method to write type annotations is to figure out types of the variables and
    - First try to find the reason behind that error. If that error can be resolved by some improvements in the codebase, then make the necessary changes. 
    - If there are no options left to resolve that error, then only go for ignoring the error. Let’s say code in a line throws [no-return-any] error and you have no other way than to suppress it, add a comment `# type: ignore[no-return-any]` to that line. 
    - Some ignored errors can be fixed in future, so make a TODO issue for them like this and write a todo in the file with the issue number of the issue created.
+
+    **Note**: While adding `# type: ignore[code]` statements, the line length can increase beyond 80(this is our max line length limit) and this will throw lint errors. So try to split the code in multiple lines so that we don't cross the limit. If it is not possible, ignore the line-too-long error by using the pylint pragma after the type annotation like`# type: ignore[code] # pylint: disable=line-too-long`.
+
 6. If stubs of some third party library are missing and mypy notifies it.
     Errors thrown by mypy:
 	```
