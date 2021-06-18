@@ -175,9 +175,9 @@ Error explained: Mypy checks whether the assigned expression is compatible with 
 Mypy docs [link](https://mypy.readthedocs.io/en/stable/error_code_list.html#check-types-in-assignment-statement-assignment) for this error.
 
 
-####a.
+#### a.
 
-#####Violation:
+##### Violation:
 
 We assign variables to be of a particular type but later assign a value of different type.
 
@@ -210,7 +210,7 @@ def test_recursively_remove_key(self):
 
   
 
-#####Solution:
+##### Solution:
 
 The solution here is to break down the test into multiple smaller tests. For this, refer to point 1 [here](https://github.com/oppia/oppia/wiki/Writing-backend-tests#common-testing-scenarios). It states that if a function tests more than one behaviour, split the test into multiple parts.
 
